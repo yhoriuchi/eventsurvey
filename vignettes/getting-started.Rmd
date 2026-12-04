@@ -23,13 +23,15 @@ event.
 These examples use version 0.4.2, with daily calibration followed by
 aggregation for period averages.
 
+Install the current release from CRAN and check the installed version:
+
 ```{r installation, eval = FALSE}
-install.packages("remotes")
-remotes::install_github("yhoriuchi/eventsurvey", ref = "v0.4.2")
+install.packages("eventsurvey")
 packageVersion("eventsurvey")
 ```
 
-The installation is pinned to the `v0.4.2` release for reproducibility.
+To install version 0.4.2 specifically, see the
+[pinned installation instructions](https://yhoriuchi.github.io/eventsurvey/#installation).
 
 ## 1. Prepare respondent-level data
 

@@ -13,8 +13,11 @@ home:
 navbar:
   structure:
     left: [home, articles, reference, news, faq_page]
-    right: [github, issues]
+    right: [cran, github, issues]
   components:
+    cran:
+      text: "CRAN"
+      href: https://CRAN.R-project.org/package=eventsurvey
     faq_page:
       text: "FAQ"
       href: articles/faq.html

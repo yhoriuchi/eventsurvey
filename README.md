@@ -5,8 +5,7 @@
 <p align="center">
   <a href="https://github.com/yhoriuchi/eventsurvey/releases/latest"><img src="https://img.shields.io/github/v/release/yhoriuchi/eventsurvey?sort=semver" alt="Latest GitHub release" /></a>
   <a href="https://github.com/yhoriuchi/eventsurvey/actions/workflows/R-CMD-check.yaml"><img src="https://github.com/yhoriuchi/eventsurvey/actions/workflows/R-CMD-check.yaml/badge.svg" alt="R-CMD-check status" /></a>
-  <img src="https://img.shields.io/badge/CRAN-under%20review-yellow" alt="CRAN under review" />
-  <img src="https://img.shields.io/badge/downloads-not%20available-lightgrey" alt="Downloads not available" />
+  <a href="https://CRAN.R-project.org/package=eventsurvey"><img src="https://img.shields.io/badge/CRAN-available-blue" alt="Available on CRAN" /></a>
 </p>
 
 ## Causal inference for events during survey fieldwork
@@ -24,20 +23,23 @@ after generating an HTML report. Estimates and inference are unchanged from
 version 0.4.1. See the [changelog](https://yhoriuchi.github.io/eventsurvey/news/index.html)
 for details.
 
-Version 0.4.2 was submitted to CRAN on November 12, 2026, and is under review.
-It is available from GitHub using the installation command below.
+Version 0.4.2 was published on [CRAN](https://CRAN.R-project.org/package=eventsurvey)
+on December 4, 2026.
 
 ## Installation
 
-Install version 0.4.2, which uses daily estimand-specific
-calibration followed by aggregation for period averages:
+Install the current release from CRAN:
+
+```r
+install.packages("eventsurvey")
+```
+
+To install version 0.4.2 specifically for reproducibility, use the GitHub tag:
 
 ```r
 install.packages("remotes")
 remotes::install_github("yhoriuchi/eventsurvey", ref = "v0.4.2")
 ```
-
-This command pins the installation to the `v0.4.2` release for reproducibility.
 
 Check your installed package version with `packageVersion("eventsurvey")`.
 The release badge links to the [latest published release](https://github.com/yhoriuchi/eventsurvey/releases/latest);
