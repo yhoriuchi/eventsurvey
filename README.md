@@ -41,7 +41,6 @@ install.packages("remotes")
 remotes::install_github("yhoriuchi/eventsurvey", ref = "v0.4.2")
 ```
 
-Check your installed package version with `packageVersion("eventsurvey")`.
 The release badge links to the [latest published release](https://github.com/yhoriuchi/eventsurvey/releases/latest);
 the website's navigation bar shows the version used to build its documentation.
 

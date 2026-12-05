@@ -20,18 +20,11 @@ event.
 
 ## Install the current version
 
-These examples use version 0.4.2, with daily calibration followed by
-aggregation for period averages.
-
-Install the current release from CRAN and check the installed version:
+Install the current release from CRAN:
 
 ```{r installation, eval = FALSE}
 install.packages("eventsurvey")
-packageVersion("eventsurvey")
 ```
-
-To install version 0.4.2 specifically, see the
-[pinned installation instructions](https://yhoriuchi.github.io/eventsurvey/#installation).
 
 ## 1. Prepare respondent-level data
 

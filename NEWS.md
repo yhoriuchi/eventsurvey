@@ -1,5 +1,7 @@
 # eventsurvey 0.4.2
 
+* First release on [CRAN](https://CRAN.R-project.org/package=eventsurvey) on
+  December 4, 2026.
 * Fixes README article and reference links to use absolute website URLs,
   so they work when displayed outside the package website.
 * Restores the caller's knitr duplicate-label option after generating a report.
