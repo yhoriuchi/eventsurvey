@@ -20,5 +20,8 @@ jobs:
           extra-packages: any::rcmdcheck
           needs: check
       - name: Check
+        env:
+          # CI can check the same version that is already published on CRAN.
+          _R_CHECK_CRAN_INCOMING_REMOTE_: "false"
         run: rcmdcheck::rcmdcheck(args = c("--no-manual", "--as-cran"), error_on = "warning")
         shell: Rscript {0}
