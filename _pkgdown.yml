@@ -49,6 +49,7 @@ articles:
 - title: Methodology
   desc: Understand the estimand, identifying assumptions, uncertainty, and sensitivity choices.
   contents:
+  - paper
   - methodology
   - sensitivity
   - faq
