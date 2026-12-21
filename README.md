@@ -17,6 +17,34 @@ without the event, and compares that counterfactual with the observed
 post-event outcomes. The package provides estimates, uncertainty intervals,
 automatic diagnostics, figures, and a shareable HTML report.
 
+## The paper behind eventsurvey
+
+`eventsurvey` implements the method we develop in **“Causal Inference in
+Event-During-Survey Designs.”** The full manuscript is not yet publicly available.
+
+**Summary.** Even when an event is unexpected and interview timing is as good
+as random, public opinion may already be changing, and different people may
+respond before and after the event. For each post-event survey sample, we ask
+what respondents would have reported at that same time had the event not
+occurred. We project the pre-event trend forward over a short period and test
+how well similar forecasts perform before the event. We use those forecast
+errors to construct confidence intervals for the effect at each point in time.
+In reanalyses of the 2016 U.S. election and the 2005 London bombings, some
+apparent changes in opinion are difficult to distinguish from forecast error.
+
+### How to cite the paper and the package
+
+If you use `eventsurvey` in your research, **please cite both the paper and
+the R package**.
+
+**Paper.** Horiuchi, Yusaku, Guoer Liu, Jieun Oh, and Yuki Shiraito. 2026.
+“Causal Inference in Event-During-Survey Designs.” Unpublished manuscript,
+December 21.
+
+**R package.** Horiuchi, Yusaku, Guoer Liu, Jieun Oh, and Yuki Shiraito. 2026.
+*eventsurvey: Causal Inference for Events During Surveys*. R package version
+0.4.2. <https://yhoriuchi.github.io/eventsurvey/>
+
 ## Version 0.4.2
 
 Version 0.4.2 fixes documentation links and restores the caller's knitr option
