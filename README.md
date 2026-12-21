@@ -6,6 +6,7 @@
   <a href="https://github.com/yhoriuchi/eventsurvey/releases/latest"><img src="https://img.shields.io/github/v/release/yhoriuchi/eventsurvey?sort=semver" alt="Latest GitHub release" /></a>
   <a href="https://github.com/yhoriuchi/eventsurvey/actions/workflows/R-CMD-check.yaml"><img src="https://github.com/yhoriuchi/eventsurvey/actions/workflows/R-CMD-check.yaml/badge.svg" alt="R-CMD-check status" /></a>
   <a href="https://CRAN.R-project.org/package=eventsurvey"><img src="https://img.shields.io/badge/CRAN-available-blue" alt="Available on CRAN" /></a>
+  <a href="https://cranlogs.r-pkg.org/badges/grand-total/eventsurvey"><img src="https://cranlogs.r-pkg.org/badges/grand-total/eventsurvey" alt="Total CRAN downloads" /></a>
 </p>
 
 ## Causal inference for events during survey fieldwork
